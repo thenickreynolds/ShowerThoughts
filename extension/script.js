@@ -1,4 +1,9 @@
-var appstore = chrome.storage.sync;
+var appstore = (chrome.storage && chrome.storage.sync)
+    ? chrome.storage.sync
+	: {
+		get: function(data, callback) { callback(null); },
+		set: function() { }
+	};
 var globalData = {};
 
 $('document').ready(function(){

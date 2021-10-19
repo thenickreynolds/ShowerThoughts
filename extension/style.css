@@ -32,26 +32,25 @@ body {
 }
 
 #centercontainer {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
   top: 0;
   left: 0;
-  bottom: 0;
-  right: 0;
-  position: absolute;
-  left:50%;
-  top:50%;
-  transform: translate(-50%, -50%);
-  display: table;
-  padding: 10%;
-  max-width: 1500px;
 }
 
 #quote {
   text-align: center;
   font-size:50px;
+  margin: 100px 100px 0px 100px;
 }
 
 #author {
-  margin-top: 40px;
+  margin: 40px 100px 100px 100px;
   text-align: right;
   font-size: 20px;
 }
