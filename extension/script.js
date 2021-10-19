@@ -37,7 +37,7 @@ var refresh = function(force) {
 };
 
 var isValidData = function (data) {
-	return data !== null && data.shower !== null && data.earth !== null && data.date !== null;
+	return data && data.shower && data.earth && data.date;
 };
 
 var loadFromNetwork = function () {
