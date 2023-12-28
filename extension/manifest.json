@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Shower Thoughts New Tab",
-  "version": "1.7",
+  "version": "1.8",
   "description": "Shower Thoughts and Earth Porn",
   "icons": {
     "16": "icon.png",
